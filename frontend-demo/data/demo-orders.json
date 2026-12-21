@@ -1,0 +1,16 @@
+{
+  "_note": "Demo-only sample orders. order_date and order_code are derived in the browser from today's date (Asia/Jakarta) so every page agrees. Names, totals and tax are computed from catalog.json. Statuses are fixed and never change.",
+  "orders": [
+    { "queue_number": "001", "time": "10:42", "customer_name": "Rina",   "payment_method": "Bayar di Kasir",  "payment_status": "Lunas",         "order_status": "Disajikan",  "items": [ { "code": "RIC001", "quantity": 1 }, { "code": "JUI001", "quantity": 1 } ] },
+    { "queue_number": "002", "time": "11:05", "customer_name": "Bagas",  "payment_method": "Bayar di Tempat", "payment_status": "Lunas",         "order_status": "Disajikan",  "items": [ { "code": "STK001", "quantity": 2 }, { "code": "REF001", "quantity": 2 } ] },
+    { "queue_number": "003", "time": "11:30", "customer_name": "Salsa",  "payment_method": "Bayar di Kasir",  "payment_status": "Lunas",         "order_status": "Disajikan",  "items": [ { "code": "SAL001", "quantity": 1 }, { "code": "SMO002", "quantity": 1 } ] },
+    { "queue_number": "004", "time": "12:10", "customer_name": "Dimas",  "payment_method": "Bayar di Kasir",  "payment_status": "Lunas",         "order_status": "Disajikan",  "items": [ { "code": "BUR001", "quantity": 2 }, { "code": "JUI002", "quantity": 1 }, { "code": "REF004", "quantity": 1 } ] },
+    { "queue_number": "005", "time": "12:25", "customer_name": "Nadia",  "payment_method": "Bayar di Kasir",  "payment_status": "Belum Dibayar", "order_status": "Dibatalkan", "items": [ { "code": "RIC002", "quantity": 1 } ] },
+    { "queue_number": "006", "time": "12:48", "customer_name": "Fajar",  "payment_method": "Bayar di Tempat", "payment_status": "Lunas",         "order_status": "Siap",       "items": [ { "code": "STK002", "quantity": 1 }, { "code": "SMO001", "quantity": 1 } ] },
+    { "queue_number": "007", "time": "13:02", "customer_name": "Citra",  "payment_method": "Bayar di Kasir",  "payment_status": "Belum Dibayar", "order_status": "Siap",       "items": [ { "code": "RIC004", "quantity": 1, "note": "Sambal on the side" }, { "code": "REF002", "quantity": 1 } ] },
+    { "queue_number": "008", "time": "13:15", "customer_name": "Reza",   "payment_method": "Bayar di Kasir",  "payment_status": "Lunas",         "order_status": "Diproses",   "items": [ { "code": "SAL004", "quantity": 2 } ] },
+    { "queue_number": "009", "time": "13:22", "customer_name": "Putri",  "payment_method": "Bayar di Tempat", "payment_status": "Belum Dibayar", "order_status": "Diproses",   "items": [ { "code": "BUR003", "quantity": 1 }, { "code": "JUI003", "quantity": 1 } ] },
+    { "queue_number": "010", "time": "13:31", "customer_name": "Andi",   "payment_method": "Bayar di Kasir",  "payment_status": "Belum Dibayar", "order_status": "Baru",       "items": [ { "code": "RIC003", "quantity": 2 }, { "code": "SMO003", "quantity": 1 } ] },
+    { "queue_number": "011", "time": "13:38", "customer_name": "Maya",   "payment_method": "Bayar di Kasir",  "payment_status": "Belum Dibayar", "order_status": "Baru",       "items": [ { "code": "STK004", "quantity": 1 }, { "code": "REF003", "quantity": 1 } ] }
+  ]
+}

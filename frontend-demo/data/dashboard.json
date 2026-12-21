@@ -1,0 +1,13 @@
+{
+  "_note": "Dashboard configuration for the demo. All numeric metrics (revenue, transactions, average, active orders, latest queue) are computed in the browser from demo-orders.json + catalog.json so they always agree with Orders, Queue and Track.",
+  "restaurant": {
+    "is_open": true,
+    "today_hours": "10:00 – 00:00 WIB",
+    "label": "Restaurant open"
+  },
+  "metrics": {
+    "revenue_status": "Disajikan",
+    "active_statuses": ["Baru", "Diproses", "Siap"],
+    "recent_orders_limit": 10
+  }
+}

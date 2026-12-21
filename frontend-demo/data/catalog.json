@@ -1,0 +1,961 @@
+{
+  "tax_rate": 0.1,
+  "categories": [
+    {
+      "id": 1,
+      "name": "Steak",
+      "slug": "steak",
+      "is_beverage": 0,
+      "sort_order": 1,
+      "active_product_count": 4,
+      "total_linked_product_count": 4
+    },
+    {
+      "id": 2,
+      "name": "Salad",
+      "slug": "salad",
+      "is_beverage": 0,
+      "sort_order": 2,
+      "active_product_count": 4,
+      "total_linked_product_count": 4
+    },
+    {
+      "id": 3,
+      "name": "Burrito",
+      "slug": "burrito",
+      "is_beverage": 0,
+      "sort_order": 3,
+      "active_product_count": 4,
+      "total_linked_product_count": 4
+    },
+    {
+      "id": 4,
+      "name": "Rice Bowl",
+      "slug": "rice-bowl",
+      "is_beverage": 0,
+      "sort_order": 4,
+      "active_product_count": 4,
+      "total_linked_product_count": 4
+    },
+    {
+      "id": 5,
+      "name": "Juice",
+      "slug": "juice",
+      "is_beverage": 1,
+      "sort_order": 5,
+      "active_product_count": 4,
+      "total_linked_product_count": 4
+    },
+    {
+      "id": 6,
+      "name": "Smoothies",
+      "slug": "smoothies",
+      "is_beverage": 1,
+      "sort_order": 6,
+      "active_product_count": 4,
+      "total_linked_product_count": 4
+    },
+    {
+      "id": 7,
+      "name": "Refresher",
+      "slug": "refresher",
+      "is_beverage": 1,
+      "sort_order": 7,
+      "active_product_count": 4,
+      "total_linked_product_count": 4
+    }
+  ],
+  "labels": [
+    {
+      "id": 1,
+      "name": "Signature",
+      "product_count": 4
+    },
+    {
+      "id": 2,
+      "name": "Chef Pick",
+      "product_count": 3
+    },
+    {
+      "id": 3,
+      "name": "Spicy",
+      "product_count": 2
+    },
+    {
+      "id": 4,
+      "name": "Fresh Pressed",
+      "product_count": 4
+    }
+  ],
+  "products": [
+    {
+      "id": 2,
+      "category_id": 1,
+      "category_name": "Steak",
+      "category_slug": "steak",
+      "is_beverage": 0,
+      "code": "STK002",
+      "name": "Black Pepper Beef Steak",
+      "description": "130 g lean beef matang, kentang 120 g, sayuran 80 g, black pepper sauce",
+      "price": 49000,
+      "image_path": "assets/products/STK002.webp",
+      "availability": "Tersedia",
+      "protein_g": 34,
+      "calories_kcal": 590,
+      "added_sugar_g": null,
+      "labels": [
+        {
+          "id": 2,
+          "name": "Chef Pick"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "34 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "590 kcal"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "category_name": "Steak",
+      "category_slug": "steak",
+      "is_beverage": 0,
+      "code": "STK003",
+      "name": "Garlic Butter Chicken Steak",
+      "description": "150 g chicken breast matang, kentang 120 g, sayuran 80 g, garlic butter sauce",
+      "price": 41000,
+      "image_path": "assets/products/STK003.webp",
+      "availability": "Tersedia",
+      "protein_g": 42,
+      "calories_kcal": 565,
+      "added_sugar_g": null,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "42 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "565 kcal"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "category_id": 1,
+      "category_name": "Steak",
+      "category_slug": "steak",
+      "is_beverage": 0,
+      "code": "STK001",
+      "name": "Herb Grilled Chicken Steak",
+      "description": "150 g chicken breast matang, kentang 120 g, sayuran 80 g, herb sauce",
+      "price": 39000,
+      "image_path": "assets/products/STK001.webp",
+      "availability": "Tersedia",
+      "protein_g": 43,
+      "calories_kcal": 520,
+      "added_sugar_g": null,
+      "labels": [
+        {
+          "id": 1,
+          "name": "Signature"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "43 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "520 kcal"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category_id": 1,
+      "category_name": "Steak",
+      "category_slug": "steak",
+      "is_beverage": 0,
+      "code": "STK004",
+      "name": "Teriyaki Beef Steak",
+      "description": "130 g lean beef matang, nasi 120 g, sayuran 80 g, teriyaki glaze",
+      "price": 49000,
+      "image_path": "assets/products/STK004.webp",
+      "availability": "Tersedia",
+      "protein_g": 33,
+      "calories_kcal": 610,
+      "added_sugar_g": null,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "33 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "610 kcal"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category_id": 2,
+      "category_name": "Salad",
+      "category_slug": "salad",
+      "is_beverage": 0,
+      "code": "SAL003",
+      "name": "Beef Garden Salad",
+      "description": "100 g lean beef matang, mixed greens 120 g, tomat, dressing",
+      "price": 39000,
+      "image_path": "assets/products/SAL003.webp",
+      "availability": "Tersedia",
+      "protein_g": 29,
+      "calories_kcal": 410,
+      "added_sugar_g": null,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "29 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "410 kcal"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category_id": 2,
+      "category_name": "Salad",
+      "category_slug": "salad",
+      "is_beverage": 0,
+      "code": "SAL001",
+      "name": "Chicken Avocado Salad",
+      "description": "120 g chicken matang, avocado 50 g, mixed greens 100 g, dressing",
+      "price": 35000,
+      "image_path": "assets/products/SAL001.webp",
+      "availability": "Tersedia",
+      "protein_g": 38,
+      "calories_kcal": 390,
+      "added_sugar_g": null,
+      "labels": [
+        {
+          "id": 1,
+          "name": "Signature"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "38 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "390 kcal"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "category_id": 2,
+      "category_name": "Salad",
+      "category_slug": "salad",
+      "is_beverage": 0,
+      "code": "SAL004",
+      "name": "Grilled Chicken Caesar Salad",
+      "description": "120 g chicken matang, romaine 100 g, parmesan, croutons, Caesar dressing",
+      "price": 36000,
+      "image_path": "assets/products/SAL004.webp",
+      "availability": "Tersedia",
+      "protein_g": 39,
+      "calories_kcal": 440,
+      "added_sugar_g": null,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "39 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "440 kcal"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category_id": 2,
+      "category_name": "Salad",
+      "category_slug": "salad",
+      "is_beverage": 0,
+      "code": "SAL002",
+      "name": "Tuna Egg Salad",
+      "description": "tuna 100 g, 1 telur, mixed greens 100 g, dressing",
+      "price": 34000,
+      "image_path": "assets/products/SAL002.webp",
+      "availability": "Tersedia",
+      "protein_g": 32,
+      "calories_kcal": 350,
+      "added_sugar_g": null,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "32 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "350 kcal"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "category_id": 3,
+      "category_name": "Burrito",
+      "category_slug": "burrito",
+      "is_beverage": 0,
+      "code": "BUR004",
+      "name": "Beef & Black Bean Burrito",
+      "description": "tortilla 10 inci, 90 g beef matang, black beans 60 g, sayuran",
+      "price": 37000,
+      "image_path": "assets/products/BUR004.webp",
+      "availability": "Tersedia",
+      "protein_g": 27,
+      "calories_kcal": 575,
+      "added_sugar_g": null,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "27 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "575 kcal"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "category_id": 3,
+      "category_name": "Burrito",
+      "category_slug": "burrito",
+      "is_beverage": 0,
+      "code": "BUR003",
+      "name": "Chicken Egg Burrito",
+      "description": "tortilla 10 inci, 90 g chicken matang, 1 telur, keju 15 g, sayuran",
+      "price": 34000,
+      "image_path": "assets/products/BUR003.webp",
+      "availability": "Tersedia",
+      "protein_g": 32,
+      "calories_kcal": 560,
+      "added_sugar_g": null,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "32 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "560 kcal"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "category_id": 3,
+      "category_name": "Burrito",
+      "category_slug": "burrito",
+      "is_beverage": 0,
+      "code": "BUR001",
+      "name": "Grilled Chicken Burrito",
+      "description": "tortilla 10 inci, 100 g chicken matang, nasi 70 g, sayuran, salsa",
+      "price": 32000,
+      "image_path": "assets/products/BUR001.webp",
+      "availability": "Tersedia",
+      "protein_g": 32,
+      "calories_kcal": 520,
+      "added_sugar_g": null,
+      "labels": [
+        {
+          "id": 2,
+          "name": "Chef Pick"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "32 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "520 kcal"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "category_id": 3,
+      "category_name": "Burrito",
+      "category_slug": "burrito",
+      "is_beverage": 0,
+      "code": "BUR002",
+      "name": "Mexican Beef Burrito",
+      "description": "tortilla 10 inci, 100 g beef matang, black beans 50 g, sayuran, salsa",
+      "price": 37000,
+      "image_path": "assets/products/BUR002.webp",
+      "availability": "Tersedia",
+      "protein_g": 28,
+      "calories_kcal": 570,
+      "added_sugar_g": null,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "28 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "570 kcal"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "category_id": 4,
+      "category_name": "Rice Bowl",
+      "category_slug": "rice-bowl",
+      "is_beverage": 0,
+      "code": "RIC002",
+      "name": "Beef Black Pepper Bowl",
+      "description": "nasi 150 g, 100 g beef matang, sayuran 70 g, black pepper sauce",
+      "price": 39000,
+      "image_path": "assets/products/RIC002.webp",
+      "availability": "Tersedia",
+      "protein_g": 29,
+      "calories_kcal": 590,
+      "added_sugar_g": null,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "29 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "590 kcal"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "category_id": 4,
+      "category_name": "Rice Bowl",
+      "category_slug": "rice-bowl",
+      "is_beverage": 0,
+      "code": "RIC004",
+      "name": "Chicken Sambal Matah Bowl",
+      "description": "nasi 150 g, 120 g chicken matang, sambal matah, sayuran",
+      "price": 33000,
+      "image_path": "assets/products/RIC004.webp",
+      "availability": "Tersedia",
+      "protein_g": 36,
+      "calories_kcal": 550,
+      "added_sugar_g": null,
+      "labels": [
+        {
+          "id": 3,
+          "name": "Spicy"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "36 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "550 kcal"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "category_id": 4,
+      "category_name": "Rice Bowl",
+      "category_slug": "rice-bowl",
+      "is_beverage": 0,
+      "code": "RIC001",
+      "name": "Chicken Teriyaki Bowl",
+      "description": "nasi 150 g, 120 g chicken matang, sayuran 70 g, teriyaki sauce",
+      "price": 32000,
+      "image_path": "assets/products/RIC001.webp",
+      "availability": "Tersedia",
+      "protein_g": 36,
+      "calories_kcal": 560,
+      "added_sugar_g": null,
+      "labels": [
+        {
+          "id": 1,
+          "name": "Signature"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "36 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "560 kcal"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "category_id": 4,
+      "category_name": "Rice Bowl",
+      "category_slug": "rice-bowl",
+      "is_beverage": 0,
+      "code": "RIC003",
+      "name": "Korean Gochujang Chicken Bowl",
+      "description": "nasi 150 g, 120 g chicken matang, sayuran 70 g, gochujang sauce",
+      "price": 34000,
+      "image_path": "assets/products/RIC003.webp",
+      "availability": "Tersedia",
+      "protein_g": 36,
+      "calories_kcal": 590,
+      "added_sugar_g": null,
+      "labels": [
+        {
+          "id": 3,
+          "name": "Spicy"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "36 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "590 kcal"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "category_id": 5,
+      "category_name": "Juice",
+      "category_slug": "juice",
+      "is_beverage": 1,
+      "code": "JUI001",
+      "name": "Fresh Orange Juice",
+      "description": "250 ml, jeruk segar, air/es bila diperlukan, tanpa pemanis tambahan",
+      "price": 18000,
+      "image_path": "assets/products/JUI001.webp",
+      "availability": "Tersedia",
+      "protein_g": 2,
+      "calories_kcal": 115,
+      "added_sugar_g": 0,
+      "labels": [
+        {
+          "id": 4,
+          "name": "Fresh Pressed"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "2 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "115 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "category_id": 5,
+      "category_name": "Juice",
+      "category_slug": "juice",
+      "is_beverage": 1,
+      "code": "JUI003",
+      "name": "Pineapple Juice",
+      "description": "250 ml, nanas segar, air/es bila diperlukan, tanpa pemanis tambahan",
+      "price": 17000,
+      "image_path": "assets/products/JUI003.webp",
+      "availability": "Tersedia",
+      "protein_g": 1,
+      "calories_kcal": 105,
+      "added_sugar_g": 0,
+      "labels": [
+        {
+          "id": 4,
+          "name": "Fresh Pressed"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "1 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "105 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "category_id": 5,
+      "category_name": "Juice",
+      "category_slug": "juice",
+      "is_beverage": 1,
+      "code": "JUI004",
+      "name": "Pink Guava Juice",
+      "description": "250 ml, jambu merah segar, air/es bila diperlukan, tanpa pemanis tambahan",
+      "price": 17000,
+      "image_path": "assets/products/JUI004.webp",
+      "availability": "Tersedia",
+      "protein_g": 2,
+      "calories_kcal": 110,
+      "added_sugar_g": 0,
+      "labels": [
+        {
+          "id": 4,
+          "name": "Fresh Pressed"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "2 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "110 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "category_id": 5,
+      "category_name": "Juice",
+      "category_slug": "juice",
+      "is_beverage": 1,
+      "code": "JUI002",
+      "name": "Watermelon Juice",
+      "description": "250 ml, semangka segar, air/es bila diperlukan, tanpa pemanis tambahan",
+      "price": 15000,
+      "image_path": "assets/products/JUI002.webp",
+      "availability": "Tersedia",
+      "protein_g": 1,
+      "calories_kcal": 80,
+      "added_sugar_g": 0,
+      "labels": [
+        {
+          "id": 4,
+          "name": "Fresh Pressed"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "1 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "80 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "category_id": 6,
+      "category_name": "Smoothies",
+      "category_slug": "smoothies",
+      "is_beverage": 1,
+      "code": "SMO001",
+      "name": "Banana Peanut Butter Protein",
+      "description": "300 ml, pisang, peanut butter, susu plain tanpa gula tambahan, whey protein tanpa gula tambahan",
+      "price": 25000,
+      "image_path": "assets/products/SMO001.webp",
+      "availability": "Tersedia",
+      "protein_g": 25,
+      "calories_kcal": 310,
+      "added_sugar_g": 0,
+      "labels": [
+        {
+          "id": 1,
+          "name": "Signature"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "25 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "310 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "category_id": 6,
+      "category_name": "Smoothies",
+      "category_slug": "smoothies",
+      "is_beverage": 1,
+      "code": "SMO004",
+      "name": "Chocolate Banana Protein",
+      "description": "300 ml, pisang, cocoa tanpa gula, susu plain, whey protein tanpa gula tambahan",
+      "price": 26000,
+      "image_path": "assets/products/SMO004.webp",
+      "availability": "Tersedia",
+      "protein_g": 25,
+      "calories_kcal": 320,
+      "added_sugar_g": 0,
+      "labels": [
+        {
+          "id": 2,
+          "name": "Chef Pick"
+        }
+      ],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "25 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "320 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "category_id": 6,
+      "category_name": "Smoothies",
+      "category_slug": "smoothies",
+      "is_beverage": 1,
+      "code": "SMO003",
+      "name": "Mango Greek Yogurt",
+      "description": "300 ml, mangga, Greek yogurt plain, susu plain tanpa gula tambahan",
+      "price": 23000,
+      "image_path": "assets/products/SMO003.webp",
+      "availability": "Tersedia",
+      "protein_g": 14,
+      "calories_kcal": 225,
+      "added_sugar_g": 0,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "14 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "225 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "category_id": 6,
+      "category_name": "Smoothies",
+      "category_slug": "smoothies",
+      "is_beverage": 1,
+      "code": "SMO002",
+      "name": "Strawberry Greek Yogurt",
+      "description": "300 ml, stroberi, Greek yogurt plain, susu plain tanpa gula tambahan",
+      "price": 23000,
+      "image_path": "assets/products/SMO002.webp",
+      "availability": "Tersedia",
+      "protein_g": 15,
+      "calories_kcal": 210,
+      "added_sugar_g": 0,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "15 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "210 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "category_id": 7,
+      "category_name": "Refresher",
+      "category_slug": "refresher",
+      "is_beverage": 1,
+      "code": "REF004",
+      "name": "Cucumber Mint Refresher",
+      "description": "300 ml, mentimun, mint, lime, sparkling water, tanpa pemanis tambahan",
+      "price": 16000,
+      "image_path": "assets/products/REF004.webp",
+      "availability": "Tersedia",
+      "protein_g": 0,
+      "calories_kcal": 20,
+      "added_sugar_g": 0,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "0 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "20 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "category_id": 7,
+      "category_name": "Refresher",
+      "category_slug": "refresher",
+      "is_beverage": 1,
+      "code": "REF001",
+      "name": "Lemon Mint Refresher",
+      "description": "300 ml, lemon, mint, sparkling water, tanpa pemanis tambahan",
+      "price": 16000,
+      "image_path": "assets/products/REF001.webp",
+      "availability": "Tersedia",
+      "protein_g": 0,
+      "calories_kcal": 25,
+      "added_sugar_g": 0,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "0 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "25 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "category_id": 7,
+      "category_name": "Refresher",
+      "category_slug": "refresher",
+      "is_beverage": 1,
+      "code": "REF002",
+      "name": "Lychee Lime Refresher",
+      "description": "300 ml, buah lychee, lime, sparkling water, tanpa pemanis tambahan",
+      "price": 18000,
+      "image_path": "assets/products/REF002.webp",
+      "availability": "Tersedia",
+      "protein_g": 0,
+      "calories_kcal": 65,
+      "added_sugar_g": 0,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "0 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "65 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "category_id": 7,
+      "category_name": "Refresher",
+      "category_slug": "refresher",
+      "is_beverage": 1,
+      "code": "REF003",
+      "name": "Strawberry Citrus Refresher",
+      "description": "300 ml, stroberi, citrus, sparkling water, tanpa pemanis tambahan",
+      "price": 18000,
+      "image_path": "assets/products/REF003.webp",
+      "availability": "Tersedia",
+      "protein_g": 0,
+      "calories_kcal": 45,
+      "added_sugar_g": 0,
+      "labels": [],
+      "nutrition": [
+        {
+          "type": "protein",
+          "text": "0 g Protein"
+        },
+        {
+          "type": "calories",
+          "text": "45 kcal"
+        },
+        {
+          "type": "added_sugar",
+          "text": "0 g Added Sugar"
+        }
+      ]
+    }
+  ]
+}
