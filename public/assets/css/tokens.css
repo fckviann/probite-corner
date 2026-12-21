@@ -1,0 +1,174 @@
+/* ==========================================================================
+   Probite Corner — Unified Design Tokens (Merged from Figma Make Design System)
+   ========================================================================== */
+
+:root {
+    /* Figma Design System Tokens */
+    --bg: #f9f9f8;
+    --surface: #ffffff;
+    --muted: #f3f2ef;
+    --ink: #1c1b1a;
+    --subtle: #57534e;
+    --red: #9e2a2b;
+    --red-dark: #842223;
+    --red-soft: #fbf1f1;
+    --cream: #f6f1e7;
+    --cream-deep: #ece3d3;
+    --border: #dedbd6;
+    --green: #467354;
+
+    /* Backwards-compatible aliases for operational badges & modals */
+    --pb-bg: var(--bg);
+    --pb-surface: var(--surface);
+    --pb-surface-muted: var(--muted);
+    --pb-ink: var(--ink);
+    --pb-ink-secondary: var(--subtle);
+    --pb-ink-muted: #78716c;
+    --pb-border: var(--border);
+    --pb-border-strong: #cfcac2;
+
+    --pb-primary: var(--red);
+    --pb-primary-hover: var(--red-dark);
+    --pb-primary-active: #681717;
+    --pb-primary-soft: var(--red-soft);
+    --pb-primary-border: #e8caca;
+
+    --pb-cream: var(--cream);
+    --pb-cream-deep: var(--cream-deep);
+    --pb-cream-border: #e2d8c7;
+    --pb-cream-ink: #5a4b3c;
+
+    --pb-success: var(--green);
+    --pb-success-soft: #e9f2ec;
+    --pb-success-border: #c5dfce;
+
+    --pb-warning: #8b621c;
+    --pb-warning-soft: #faf0d9;
+    --pb-warning-border: #e8d5b3;
+
+    --pb-danger: #a62626;
+    --pb-danger-soft: #fbf1f1;
+    --pb-danger-border: #eac8c8;
+
+    --pb-info: #2c4a74;
+    --pb-info-soft: #eff4fa;
+    --pb-info-border: #c9d8ec;
+
+    --pb-font-heading: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --pb-font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+    --pb-radius-sm: 7px;
+    --pb-radius-md: 10px;
+    --pb-radius-lg: 12px;
+    --pb-shadow-xs: 0 1px 2px rgba(28, 27, 26, 0.04);
+    --pb-shadow-sm: 0 2px 8px rgba(28, 27, 26, 0.06);
+    --pb-shadow-md: 0 20px 60px rgba(0, 0, 0, 0.16);
+    --pb-focus-ring: 0 0 0 3px rgba(158, 42, 43, 0.14);
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+.d-none,
+[hidden] {
+    display: none !important;
+}
+
+/* Global Menu Label Pill */
+.pb-global-label {
+    display: inline-flex;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background-color: var(--cream);
+    color: var(--pb-cream-ink);
+    border: 1px solid var(--pb-cream-border);
+}
+
+/* Operational Status & Payment Badges */
+.pb-order-badge,
+.pb-pay-badge,
+.pb-avail-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    white-space: nowrap;
+}
+
+.pb-order-badge[data-status="Baru"]       { background: var(--pb-info-soft);    color: var(--pb-info);    border-color: var(--pb-info-border); }
+.pb-order-badge[data-status="Diproses"]   { background: var(--pb-warning-soft); color: var(--pb-warning); border-color: var(--pb-warning-border); }
+.pb-order-badge[data-status="Siap"]       { background: var(--pb-success-soft); color: var(--pb-success); border-color: var(--pb-success-border); }
+.pb-order-badge[data-status="Disajikan"]  { background: var(--muted);           color: #555;              border-color: var(--border); }
+.pb-order-badge[data-status="Dibatalkan"] { background: var(--pb-danger-soft);  color: var(--pb-danger);  border-color: var(--pb-danger-border); }
+
+.pb-pay-badge[data-payment="Lunas"]         { background: var(--pb-success-soft); color: var(--pb-success); border-color: var(--pb-success-border); }
+.pb-pay-badge[data-payment="Belum Dibayar"] { background: var(--pb-warning-soft); color: var(--pb-warning); border-color: var(--pb-warning-border); }
+
+.pb-avail-pill.is-avail   { background: var(--pb-success-soft); color: var(--pb-success); border-color: var(--pb-success-border); }
+.pb-avail-pill.is-soldout { background: var(--pb-danger-soft);  color: var(--pb-danger);  border-color: var(--pb-danger-border); }
+
+/* Lightweight Toast Notifications */
+.pb-toast-stack {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 2000;
+    display: grid;
+    gap: 10px;
+    max-width: min(360px, calc(100vw - 32px));
+    pointer-events: none;
+}
+
+.pb-toast {
+    pointer-events: auto;
+    background: var(--ink);
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.45;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    animation: pbToastIn 0.2s ease-out;
+}
+
+.pb-toast.is-danger {
+    background: var(--red);
+}
+
+.pb-toast.is-warning {
+    background: #8b621c;
+}
+
+.pb-toast.is-success {
+    background: var(--green);
+}
+
+.pb-toast button {
+    border: 0;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.8);
+    padding: 2px;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+}
+
+@keyframes pbToastIn {
+    from { opacity: 0; transform: translateY(-8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}

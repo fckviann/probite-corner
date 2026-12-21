@@ -1,0 +1,19 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    #Blokir akses
+    RewriteRule ^(app|database|storage|routes|tests|prompts)(/.*)?$ - [F,L]
+    RewriteRule ^(\.env(\.example)?|\.gitignore|README\.md)$ - [F,L]
+
+    #Jika request ke public/ maka ditangani public/.htaccess
+    RewriteCond %{REQUEST_URI} /public/
+    RewriteRule ^ - [L]
+
+    #Map /assets/* dan /uploads/* ke public/
+    RewriteRule ^(assets|uploads)/(.*)$ public/$1/$2 [L]
+
+    #Arahkan request ke public/index.php
+    RewriteRule ^ public/index.php [L]
+</IfModule>
